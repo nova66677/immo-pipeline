@@ -1,0 +1,15 @@
+name: immo
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - pyarrow
+  - geopandas
+  - shapely
+  - h3-py
+  - pyproj
+  - pyogrio
+  - jupyter
+  - tqdm
+  - python-dotenv

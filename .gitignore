@@ -1,0 +1,61 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+*.manifest
+*.spec
+
+# --- Notebooks ---
+.ipynb_checkpoints
+*.nbconvert.ipynb
+
+# --- Logs & Debug ---
+*.log
+*.out
+*.err
+
+# --- Virtual envs ---
+.venv/
+venv/
+env/
+.envrc
+
+# --- Poetry / Conda / Pip ---
+.poetry/
+poetry.lock
+Pipfile.lock
+.conda/
+*.conda
+*.yml.lock
+
+# --- IDEs & OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Data (gros fichiers, sensibles, temporaires) ---
+data/raw/
+data/interim/
+data/external/
+data/processed/
+*.parquet
+*.csv
+*.txt
+*.gz
+*.zip
+
+# Garder si besoin un README dans chaque dossier data
+!data/**/README.md
+
+# --- Environnements secrets ---
+.env
+*.key
+*.pem
+*.crt
+*.json
